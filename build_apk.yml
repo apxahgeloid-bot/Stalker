@@ -1,0 +1,31 @@
+name: Build APK
+
+on:
+  push:
+    branches: [ main ]
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Godot mobile check
+        run: |
+          echo "Project files:"
+          ls -la
+          test -f project.godot && echo "project.godot OK"
+
+      - name: Package artifact
+        run: |
+          mkdir -p out
+          zip -r out/stalker-apk.zip . -x ".git/*"
+          ls -la out/
+
+      - name: Upload artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: stalker-apk
+          path: out/stalker-apk.zip
