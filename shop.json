@@ -1,0 +1,16 @@
+{
+  "stock": {
+    "bread": {
+      "stock": 20,
+      "price": 120
+    },
+    "wheel": {
+      "stock": 3,
+      "price": 5800
+    },
+    "plank": {
+      "stock": 10,
+      "price": 90
+    }
+  }
+}

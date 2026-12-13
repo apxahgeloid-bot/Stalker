@@ -1,0 +1,10 @@
+ЗАПУСК НА ТЕЛЕФОНЕ (Samsung A41) БЕЗ СБОРКИ APK
+1. Скачай Godot Editor для Android (godotengine.org/download)
+2. Открой проект: папка stalker_core (project.godot)
+3. Run - игра сразу на телефоне
+СБОРКА APK НА ПК:
+1. Godot 4.3 + экспорт-шаблоны + Android SDK
+2. Экспорт-пресет Android уже настроен (export_presets.cfg)
+3. Экспорт -> build/stalker.apk
+ЧЕРЕЗ ИНТЕРНЕТ: загрузи папку в GitHub-репозиторий,
+Actions соберёт APK (.github/workflows/build_apk.yml)

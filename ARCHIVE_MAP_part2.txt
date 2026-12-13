@@ -1,0 +1,7 @@
+КАРТА АРХИВА - ЧАСТЬ 2: СИСТЕМЫ, МИР, ИНТЕРФЕЙС
+systems: goap (BFS, MAX_DEPTH=8), garage (46200/55440), craft, loot_table, trade_system, streamer (RADIUS=2), build_system
+entities: player, npc, dog, mutant, boar, stalker_npc
+ui: hud, joystick, map_circle, pda
+world: world_gen, sector
+shaders: sky_fog, film_grain, water, foliage_sway
+textures: ground, grass, wood, metal, icon_map, icon_fire, icon_pda, icon_bag

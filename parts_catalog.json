@@ -1,0 +1,16 @@
+{
+  "parts": {
+    "wheel": {
+      "price": 5800
+    },
+    "engine": {
+      "price": 12000
+    },
+    "frame": {
+      "price": 8000
+    },
+    "tank": {
+      "price": 3000
+    }
+  }
+}

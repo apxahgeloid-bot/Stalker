@@ -1,0 +1,28 @@
+{
+  "npcs": {
+    "dog1": {
+      "kind": "dog",
+      "goal": {
+        "bite": 1
+      }
+    },
+    "mut1": {
+      "kind": "mutant",
+      "goal": {
+        "hit": 1
+      }
+    },
+    "boar1": {
+      "kind": "boar",
+      "goal": {
+        "graze": 1
+      }
+    },
+    "stalker1": {
+      "kind": "stalker",
+      "goal": {
+        "fire": 1
+      }
+    }
+  }
+}

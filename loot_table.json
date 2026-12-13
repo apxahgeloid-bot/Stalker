@@ -1,0 +1,12 @@
+{
+  "table": {
+    "wood": 30,
+    "bread": 15,
+    "plank": 10,
+    "wheel": 2,
+    "frame": 1,
+    "engine": 1,
+    "tank": 3,
+    "nothing": 38
+  }
+}

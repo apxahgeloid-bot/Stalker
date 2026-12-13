@@ -1,0 +1,32 @@
+{
+  "items": {
+    "wood": {
+      "name": "Бревно",
+      "price": 40
+    },
+    "plank": {
+      "name": "Доска",
+      "price": 90
+    },
+    "bread": {
+      "name": "Хлеб",
+      "price": 120
+    },
+    "wheel": {
+      "name": "Колесо",
+      "price": 5800
+    },
+    "engine": {
+      "name": "Двигатель",
+      "price": 12000
+    },
+    "frame": {
+      "name": "Рама",
+      "price": 8000
+    },
+    "tank": {
+      "name": "Бак",
+      "price": 3000
+    }
+  }
+}

@@ -1,0 +1,26 @@
+config_version=5
+
+[application]
+config/name="STALKER: Красногорск"
+run/main_scene="res://scenes/main.tscn"
+config/features=PackedStringArray("4.3", "Mobile")
+
+[autoload]
+GameState="*res://scripts/core/game_state.gd"
+Economy="*res://scripts/core/economy.gd"
+GoalPlanner="*res://scripts/systems/goap.gd"
+TradeSystem="*res://scripts/systems/trade_system.gd"
+GarageCore="*res://scripts/systems/garage.gd"
+SectorStreamer="*res://scripts/systems/streamer.gd"
+
+[display]
+window/size/viewport_width=1280
+window/size/viewport_height=720
+window/handheld/orientation=3
+
+[input_devices]
+pointing/emulate_touch_from_mouse=true
+
+[rendering]
+renderer/rendering_method="mobile"
+environment/defaults/default_clear_color=Color(0.12, 0.13, 0.12, 1)

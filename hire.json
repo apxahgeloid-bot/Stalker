@@ -1,0 +1,10 @@
+{
+  "hire": [
+    {
+      "id": "H1",
+      "kind": "guard",
+      "wage": 500,
+      "period_hours": 24
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "sectors": [
+    {
+      "id": "R01",
+      "name": "Красногорск",
+      "type": "village",
+      "cell": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": "R02",
+      "name": "Лес",
+      "type": "forest",
+      "cell": [
+        1,
+        0
+      ]
+    },
+    {
+      "id": "R03",
+      "name": "Поля",
+      "type": "field",
+      "cell": [
+        0,
+        1
+      ]
+    },
+    {
+      "id": "R04",
+      "name": "Пустошь",
+      "type": "waste",
+      "cell": [
+        -1,
+        0
+      ]
+    },
+    {
+      "id": "R05",
+      "name": "Река",
+      "type": "water",
+      "cell": [
+        0,
+        -1
+      ]
+    }
+  ]
+}

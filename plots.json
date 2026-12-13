@@ -1,0 +1,18 @@
+{
+  "plots": [
+    {
+      "id": "P1",
+      "sector": "R01",
+      "cost": 15000,
+      "owned": false,
+      "built": {}
+    },
+    {
+      "id": "P2",
+      "sector": "R01",
+      "cost": 20000,
+      "owned": false,
+      "built": {}
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+КАРТА АРХИВА - ЧАСТЬ 3: ДАННЫЕ И ФАЙЛЫ
+data: sectors, villages, ai_configs, items, crafting, parts_catalog, shop, plots, loot_table, hire (10 JSON)
+scenes: main, player, world, hud, npc
+android_export: export_presets.cfg, MOBILE_GODOT_GUIDE.txt
+.github/workflows/build_apk.yml - облачная сборка APK
+Полный список файлов - см. отчёт валидации (VALIDATION_LOG.txt)

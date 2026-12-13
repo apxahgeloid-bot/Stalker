@@ -1,0 +1,4 @@
+КАРТА АРХИВА - ЧАСТЬ 1: ЯДРО
+project.godot - 6 автозагрузок (GameState, Economy, GoalPlanner, TradeSystem, GarageCore, SectorStreamer)
+scripts/core/game_state.gd - деньги, казна, инвентарь, сектор
+scripts/core/economy.gd - казна 5%, наценка, обмен валюты

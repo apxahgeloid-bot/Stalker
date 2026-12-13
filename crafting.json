@@ -1,0 +1,12 @@
+{
+  "recipes": {
+    "plank": {
+      "in": {
+        "wood": 2
+      },
+      "out": {
+        "plank": 1
+      }
+    }
+  }
+}

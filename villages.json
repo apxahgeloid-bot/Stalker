@@ -1,0 +1,20 @@
+{
+  "villages": [
+    {
+      "id": "V1",
+      "name": "Томаринск",
+      "npc_ids": [
+        "stalker1",
+        "stalker2"
+      ]
+    },
+    {
+      "id": "V2",
+      "name": "Красногорск",
+      "npc_ids": [
+        "stalker3",
+        "dog1"
+      ]
+    }
+  ]
+}
